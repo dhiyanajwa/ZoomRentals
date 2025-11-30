@@ -1,0 +1,11 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+    background: #f4f4f4;
+}
+
+form input, form button {
+    padding: 10px;
+    margin: 5px 0;
+    display: block;
+}
